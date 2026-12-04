@@ -1,6 +1,6 @@
 cask "nova" do
-  version "1.7"
-  sha256 "be7dfd57882a03dae1ae68647c691afb20500c4456890ee8925b8563abd5ea9e"
+  version "1.8"
+  sha256 "737b299fe69392c45a18eb8eb4e67a248a6dc145a448ddd71f89f859d4522205"
 
   url "https://github.com/byLuisMoya/Nova/releases/download/v#{version}/Nova-#{version}.zip"
   name "Nova"
